@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!nginx.conf
+!SHA256SUMS
+!sites/
+!sites/rfid/
+!sites/rfid/index.html
+!sites/control/
+!sites/control/index.html
+!sites/sensor/
+!sites/sensor/index.html
